@@ -68,8 +68,8 @@ Depuis la racine du projet, sous Windows (PowerShell) :
 py -3.12 -m venv .venv
 .venv\Scripts\Activate.ps1
 
-# 2. Installer les dépendances du cours
-pip install -r https://raw.githubusercontent.com/laxmimerit/Fine-Tuning-LLM-with-HuggingFace/main/requirements.txt
+# 2. Installer les dépendances
+pip install -r requirements.txt
 
 # 3. Ouvrir le premier notebook
 jupyter notebook Hello_transformers/Hello_Transformers.ipynb
@@ -87,6 +87,3 @@ jupyter notebook Hello_transformers/Hello_Transformers.ipynb
 | Architecture de BERT | API `Trainer` | Quantification |
 | Distillation de connaissances | Métriques d'évaluation | Instruction tuning avec `SFTTrainer` |
 
-<h2 id="credits">🙏 Crédits</h2>
-
-Ce parcours suit le cours **Fine Tuning LLM with HuggingFace Transformers for NLP** de Laxmikant (KGP Talkie). Les notebooks d'origine se trouvent dans son dépôt [Fine-Tuning-LLM-with-HuggingFace](https://github.com/laxmimerit/Fine-Tuning-LLM-with-HuggingFace).
